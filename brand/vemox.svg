@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="348" viewBox="82 61 348 348" overflow="visible">
+  <title>Vemox logo</title>
+  <style>
+    .blade { stroke-width: 2; stroke-linejoin: round; }
+    .bl { stroke: var(--primary, #22d3ee); fill: var(--primary, #22d3ee); }
+    .br { stroke: var(--secondary, #8b5cf6); fill: var(--secondary, #8b5cf6); }
+  </style>
+  <g>
+    <polygon class="blade bl" points="92,92 176,92 250,240 250,408"/>
+    <polygon class="blade br" points="420,62 336,62 262,210 262,378"/>
+  </g>
+</svg>
