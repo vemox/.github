@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640"><defs>
+      <linearGradient id="sgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A3FFF0"/><stop offset=".42" stop-color="#35E0C0"/><stop offset="1" stop-color="#0AAE9C"/></linearGradient>
+      <linearGradient id="ssoft" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35E0C0" stop-opacity=".22"/><stop offset="1" stop-color="#0AAE9C" stop-opacity=".015"/></linearGradient>
+      <linearGradient id="sedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#35E0C0" stop-opacity=".65"/><stop offset="1" stop-color="#0AAE9C" stop-opacity=".08"/></linearGradient>
+      <radialGradient id="sglow"><stop offset="0" stop-color="#35E0C0" stop-opacity=".22"/><stop offset="1" stop-color="#35E0C0" stop-opacity="0"/></radialGradient>
+      <pattern id="sgrid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/></pattern>
+      <filter id="sshadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+      <filter id="ssmallshadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+    </defs><rect width="1280" height="640" fill="#041512"/><rect width="1280" height="640" fill="url(#sgrid)"/><ellipse cx="1030" cy="330" rx="470" ry="400" fill="url(#sglow)"/>
+      <path d="M0 560 C270 455 440 670 720 565 S1050 430 1280 520" stroke="#35E0C0" stroke-opacity=".14" stroke-width="2" fill="none"/>
+      <path d="M0 592 C280 490 440 705 740 600 S1070 470 1280 552" stroke="#FFFFFF" stroke-opacity=".05" stroke-width="1" fill="none"/>
+      <rect x="58" y="58" width="1164" height="524" rx="30" fill="none" stroke="#35E0C0" stroke-opacity=".18" stroke-width="2"/>
+      <g transform="translate(100 110) scale(0.33)">
+      <rect x="20" y="122" width="34" height="58" rx="11" fill="url(#sgrad)"/>
+      <rect x="64" y="92" width="34" height="88" rx="11" fill="url(#sgrad)" opacity=".94"/>
+      <rect x="108" y="58" width="34" height="122" rx="11" fill="url(#sgrad)" opacity=".88"/>
+      <rect x="152" y="20" width="34" height="160" rx="11" fill="url(#sgrad)" opacity=".82"/>
+    </g><text x="198" y="146" font-family="Inter, Inter Display, Arial, sans-serif" font-size="18" letter-spacing="5" font-weight="650" fill="#AAB8CC">Vanilla Charts</text>
+      <text x="100" y="324" font-family="Inter, Inter Display, Arial, sans-serif" font-size="76" font-weight="700" fill="#F7F9FF">Vanilla</text><text x="100" y="400" font-family="Inter, Inter Display, Arial, sans-serif" font-size="76" font-weight="700" fill="#35E0C0">Charts</text><text x="104" y="466" font-family="Inter, Inter Display, Arial, sans-serif" font-size="24" fill="#B7C4D8">Beautiful, capable charts for the web</text>
+      <path d="M104 505 H320" stroke="#35E0C0" stroke-width="3" stroke-linecap="round"/>
+      <text x="104" y="548" font-family="Inter, Inter Display, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#6F7F98">VEMOX  /  Vanilla Charts</text>
+      <ellipse cx="942.0" cy="318.0" rx="390" ry="330" fill="url(#sglow)"/><g transform="translate(690 120) scale(0.72)">
+      <rect x="0" y="0" width="700" height="540" rx="34" fill="url(#ssoft)" stroke="#35E0C0" stroke-opacity=".28" stroke-width="2"/>
+      <path d="M30 82 H670" stroke="#FFFFFF" stroke-opacity=".11" stroke-width="2"/>
+      <circle cx="42" cy="42" r="6" fill="#35E0C0" opacity=".9"/><circle cx="66" cy="42" r="6" fill="#FFFFFF" opacity=".32"/><circle cx="90" cy="42" r="6" fill="#FFFFFF" opacity=".18"/>
+      <rect x="28" y="110" width="644" height="402" rx="24" fill="#030712" fill-opacity=".34" stroke="#FFFFFF" stroke-opacity=".07"/>
+    <g transform="translate(94 145)"><path d="M0 300 H520 M0 220 H520 M0 140 H520 M0 60 H520" stroke="#FFFFFF" stroke-opacity=".10" stroke-dasharray="5 10"/><g fill="url(#sgrad)"><rect x="38" y="205" width="52" height="95" rx="13"/><rect x="128" y="158" width="52" height="142" rx="13" opacity=".9"/><rect x="218" y="112" width="52" height="188" rx="13" opacity=".82"/><rect x="308" y="72" width="52" height="228" rx="13" opacity=".76"/><rect x="398" y="26" width="52" height="274" rx="13" opacity=".70"/></g><path d="M64 194 C125 185 142 154 154 161 S242 118 244 124 S337 71 334 82 S420 33 424 42" fill="none" stroke="#E6FFFB" stroke-width="7" stroke-linecap="round"/><g fill="#FFFFFF"><circle cx="64" cy="194" r="8"/><circle cx="154" cy="161" r="8"/><circle cx="244" cy="124" r="8"/><circle cx="334" cy="82" r="8"/><circle cx="424" cy="42" r="8"/></g></g></g>
+    </svg>
